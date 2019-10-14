@@ -9,7 +9,7 @@ Directory used for storing all the data is '.endevor' (maybe change to '.edo' in
 
 Map is defined in `submap` file in `.endevor` directory.
 
-Locations in Endevor environment are called **stage** (this is used becauge stage is shorter than location:) and refers to full location to `env-stgnum-system-subsystem`.    
+Locations in Endevor environment are called **stage** (this is used because stage is shorter than location:) and refers to full location to `env-stgnum-system-subsystem`.    
 **Stage** is stored in `STAGE` file and each **stage** has a directory (if checked out) in `.endevor/map/env-stgnum-sys-sub`.     
 Each **stage** directory may contain `index` file containing list of elements (files) in that specific **stage**. 
 
