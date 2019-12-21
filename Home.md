@@ -1,1 +1,1 @@
-Welcome to the endevor-cli wiki!
+Welcome to the edo (EnDevOr scm cli) wiki!
